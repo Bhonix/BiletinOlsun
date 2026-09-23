@@ -125,8 +125,8 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 
 ## 📞 İletişim
 
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **Email**: support@biletapp.com
+- **GitHub**: https://github.com/burak-akyurek
+- **Email**: burakakyurekk@gmail.com
 - **Website**: https://biletinolsun.com
 
 ## 🙏 Teşekkürler
